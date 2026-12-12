@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-20T19:31:10.555Z",
+  "generatedAt": "2026-12-12T04:58:44.592Z",
   "repository": "aaronflorey/php",
   "latest": {
     "stable": "8.5.5",
@@ -292,6 +292,31 @@
         "macos-x86_64": {
           "fileName": "php-8.2.32-macos-x86_64.tar.gz",
           "url": "https://github.com/aaronflorey/php/releases/download/v8.2.32/php-8.2.32-macos-x86_64.tar.gz",
+          "extension": "tar.gz"
+        }
+      }
+    },
+    "8.2.33": {
+      "version": "8.2.33",
+      "assets": {
+        "linux-aarch64": {
+          "fileName": "php-8.2.33-linux-aarch64.tar.gz",
+          "url": "https://github.com/aaronflorey/php/releases/download/v8.2.33/php-8.2.33-linux-aarch64.tar.gz",
+          "extension": "tar.gz"
+        },
+        "linux-x86_64": {
+          "fileName": "php-8.2.33-linux-x86_64.tar.gz",
+          "url": "https://github.com/aaronflorey/php/releases/download/v8.2.33/php-8.2.33-linux-x86_64.tar.gz",
+          "extension": "tar.gz"
+        },
+        "macos-aarch64": {
+          "fileName": "php-8.2.33-macos-aarch64.tar.gz",
+          "url": "https://github.com/aaronflorey/php/releases/download/v8.2.33/php-8.2.33-macos-aarch64.tar.gz",
+          "extension": "tar.gz"
+        },
+        "macos-x86_64": {
+          "fileName": "php-8.2.33-macos-x86_64.tar.gz",
+          "url": "https://github.com/aaronflorey/php/releases/download/v8.2.33/php-8.2.33-macos-x86_64.tar.gz",
           "extension": "tar.gz"
         }
       }
