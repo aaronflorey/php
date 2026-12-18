@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:20:51.193Z",
+  "generatedAt": "2026-12-18T03:40:18.813Z",
   "repository": "aaronflorey/php",
   "latest": {
     "stable": "8.5.5",
@@ -332,6 +332,31 @@
         "linux-x86_64": {
           "fileName": "php-8.2.34-linux-x86_64.tar.gz",
           "url": "https://github.com/aaronflorey/php/releases/download/v8.2.34/php-8.2.34-linux-x86_64.tar.gz",
+          "extension": "tar.gz"
+        }
+      }
+    },
+    "8.2.35": {
+      "version": "8.2.35",
+      "assets": {
+        "linux-aarch64": {
+          "fileName": "php-8.2.35-linux-aarch64.tar.gz",
+          "url": "https://github.com/aaronflorey/php/releases/download/v8.2.35/php-8.2.35-linux-aarch64.tar.gz",
+          "extension": "tar.gz"
+        },
+        "linux-x86_64": {
+          "fileName": "php-8.2.35-linux-x86_64.tar.gz",
+          "url": "https://github.com/aaronflorey/php/releases/download/v8.2.35/php-8.2.35-linux-x86_64.tar.gz",
+          "extension": "tar.gz"
+        },
+        "macos-aarch64": {
+          "fileName": "php-8.2.35-macos-aarch64.tar.gz",
+          "url": "https://github.com/aaronflorey/php/releases/download/v8.2.35/php-8.2.35-macos-aarch64.tar.gz",
+          "extension": "tar.gz"
+        },
+        "macos-x86_64": {
+          "fileName": "php-8.2.35-macos-x86_64.tar.gz",
+          "url": "https://github.com/aaronflorey/php/releases/download/v8.2.35/php-8.2.35-macos-x86_64.tar.gz",
           "extension": "tar.gz"
         }
       }
